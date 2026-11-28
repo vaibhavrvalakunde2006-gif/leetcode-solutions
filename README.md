@@ -1,4 +1,4 @@
-﻿# LeetCode Solutions
+# LeetCode Solutions
 
 My C++ and Python solutions to LeetCode problems, organized by topic.
 
@@ -30,6 +30,7 @@ My C++ and Python solutions to LeetCode problems, organized by topic.
 | 242 | Valid Anagram | Hashing | Easy |
 | 453 | Minimum Moves to Equal Array Elements | Arrays | Easy |
 | 462 | Minimum Moves to Equal Array Elements II | Sorting | Medium |
+| 1267 | Count Servers that Communicate | Arrays | Medium |
 | 1352 | Product of the Last K Numbers | Arrays | Medium |
 | 1524 | Number of Sub-arrays With Odd Sum | Prefix Sum | Medium |
 | 2124 | Check if All A's Appears Before All B's | Strings | Easy |
@@ -49,6 +50,7 @@ My C++ and Python solutions to LeetCode problems, organized by topic.
 | 3934 | Smallest Unique Subarray | Arrays | TBD |
 | 1606 | Find Servers That Handled Most Number of Requests | Heap / Fenwick Tree | Hard |
 | 3946 | Maximum Number of Items From Sale I | Dynamic Programming | Medium |
+| 3947 | Maximum Number of Items From Sale II | Greedy / Number Theory | Medium |
 
 ## Languages
 - C++
@@ -127,3 +129,8 @@ More solutions will be added as I solve new problems.
 
 - [1606. Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | [Python/1606-find-servers-that-handled-most-number-of-requests.py](Python/1606-find-servers-that-handled-most-number-of-requests.py)
 - [3946. Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [Python/3946-maximum-number-of-items-from-sale-i.py](Python/3946-maximum-number-of-items-from-sale-i.py)
+
+## Solutions Added - November 28, 2026
+
+- [1267. Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | [Python/1267-count-servers-that-communicate.py](Python/1267-count-servers-that-communicate.py) | `1795880262`
+- [3947. Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [Python/3947-maximum-number-of-items-from-sale-ii.py](Python/3947-maximum-number-of-items-from-sale-ii.py) | `1795880190`
