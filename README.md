@@ -1,4 +1,4 @@
-# LeetCode Solutions
+﻿# LeetCode Solutions
 
 My C++ and Python solutions to LeetCode problems, organized by topic.
 
@@ -81,32 +81,32 @@ My C++ and Python solutions to LeetCode problems, organized by topic.
 
 More solutions will be added as I solve new problems.
 
-## Solutions Added â€” November 20, 2026
+## Solutions Added Ã¢â‚¬â€ November 20, 2026
 
-- [3041. Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) â€” [Arrays/3041-maximize-consecutive-elements-after-modification.cpp](Arrays/3041-maximize-consecutive-elements-after-modification.cpp)
-- [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) â€” [Math/0007-reverse-integer.cpp](Math/0007-reverse-integer.cpp)
-- [8. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) â€” [Strings/0008-string-to-integer-atoi.cpp](Strings/0008-string-to-integer-atoi.cpp)
-
-
-
-## Solutions Added â€” November 21, 2026
-
-- [3331. Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) â€” [Trees/3331-find-subtree-sizes-after-changes.cpp](Trees/3331-find-subtree-sizes-after-changes.cpp) â€” 1795276753
-- [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) â€” [Strings/0012-integer-to-roman.cpp](Strings/0012-integer-to-roman.cpp) â€” 1795276789
-- [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) â€” [Strings/0013-roman-to-integer.cpp](Strings/0013-roman-to-integer.cpp) â€” 1795276828
-
-## Solutions Added â€” November 22, 2026
-
-- [15. 3Sum](https://leetcode.com/problems/3sum/) â€” [Arrays/0015-3sum.cpp](Arrays/0015-3sum.cpp) â€” `1795351499`
-- [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) â€” [Strings/0014-longest-common-prefix.cpp](Strings/0014-longest-common-prefix.cpp) â€” `1795351464`
-- [2124. Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) â€” [Strings/2124-check-if-all-as-appears-before-all-bs.cpp](Strings/2124-check-if-all-as-appears-before-all-bs.cpp) â€” `1795351427`
+- [3041. Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) Ã¢â‚¬â€ [Arrays/3041-maximize-consecutive-elements-after-modification.cpp](Arrays/3041-maximize-consecutive-elements-after-modification.cpp)
+- [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) Ã¢â‚¬â€ [Math/0007-reverse-integer.cpp](Math/0007-reverse-integer.cpp)
+- [8. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) Ã¢â‚¬â€ [Strings/0008-string-to-integer-atoi.cpp](Strings/0008-string-to-integer-atoi.cpp)
 
 
-## Solutions Added â€” November 23, 2026
 
-- [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) â€” Arrays/1352-product-of-the-last-k-numbers.cpp â€” `1795449462`
-- [16. 3Sum Closest](https://leetcode.com/problems/3sum-closest/) â€” Two-Pointers/0016-3sum-closest.cpp â€” `1795449538`
-- [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) â€” Backtracking/0017-letter-combinations-of-a-phone-number.cpp â€” `1795449626`
+## Solutions Added Ã¢â‚¬â€ November 21, 2026
+
+- [3331. Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) Ã¢â‚¬â€ [Trees/3331-find-subtree-sizes-after-changes.cpp](Trees/3331-find-subtree-sizes-after-changes.cpp) Ã¢â‚¬â€ 1795276753
+- [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) Ã¢â‚¬â€ [Strings/0012-integer-to-roman.cpp](Strings/0012-integer-to-roman.cpp) Ã¢â‚¬â€ 1795276789
+- [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) Ã¢â‚¬â€ [Strings/0013-roman-to-integer.cpp](Strings/0013-roman-to-integer.cpp) Ã¢â‚¬â€ 1795276828
+
+## Solutions Added Ã¢â‚¬â€ November 22, 2026
+
+- [15. 3Sum](https://leetcode.com/problems/3sum/) Ã¢â‚¬â€ [Arrays/0015-3sum.cpp](Arrays/0015-3sum.cpp) Ã¢â‚¬â€ `1795351499`
+- [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) Ã¢â‚¬â€ [Strings/0014-longest-common-prefix.cpp](Strings/0014-longest-common-prefix.cpp) Ã¢â‚¬â€ `1795351464`
+- [2124. Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) Ã¢â‚¬â€ [Strings/2124-check-if-all-as-appears-before-all-bs.cpp](Strings/2124-check-if-all-as-appears-before-all-bs.cpp) Ã¢â‚¬â€ `1795351427`
+
+
+## Solutions Added Ã¢â‚¬â€ November 23, 2026
+
+- [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) Ã¢â‚¬â€ Arrays/1352-product-of-the-last-k-numbers.cpp Ã¢â‚¬â€ `1795449462`
+- [16. 3Sum Closest](https://leetcode.com/problems/3sum-closest/) Ã¢â‚¬â€ Two-Pointers/0016-3sum-closest.cpp Ã¢â‚¬â€ `1795449538`
+- [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) Ã¢â‚¬â€ Backtracking/0017-letter-combinations-of-a-phone-number.cpp Ã¢â‚¬â€ `1795449626`
 
 ## Solutions Added - November 24, 2026
 
@@ -134,3 +134,7 @@ More solutions will be added as I solve new problems.
 
 - [1267. Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | [Python/1267-count-servers-that-communicate.py](Python/1267-count-servers-that-communicate.py) | `1795880262`
 - [3947. Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [Python/3947-maximum-number-of-items-from-sale-ii.py](Python/3947-maximum-number-of-items-from-sale-ii.py) | `1795880190`
+## Solutions Added - November 29, 2026
+
+- [1882. Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) - [Python/1882-process-tasks-using-servers.py](Python/1882-process-tasks-using-servers.py)
+- [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) - [Python/2076-process-restricted-friend-requests.py](Python/2076-process-restricted-friend-requests.py)
