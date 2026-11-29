@@ -1,4 +1,4 @@
-title,titleSlug,timestamp,number,difficulty,file,date
+﻿title,titleSlug,timestamp,number,difficulty,file,date
 3Sum,3sum,1795351499,15,Medium,Arrays/0015-3sum.cpp,2026-11-22
 Add Two Numbers,add-two-numbers,1794925475,2,Medium,Linked-List/0002-add-two-numbers.cpp,2026-11-17
 Calculate Digit Sum of a String,calculate-digit-sum-of-a-string,1795100184,2243,Easy,Strings/2243-calculate-digit-sum-of-a-string.cpp,2026-11-19
@@ -42,5 +42,5 @@ Find Servers That Handled Most Number of Requests,find-servers-that-handled-most
 Maximum Number of Items From Sale I,maximum-number-of-items-from-sale-i,1795750585,3946,Medium,Python/3946-maximum-number-of-items-from-sale-i.py,2026-11-27
 Count Servers that Communicate,count-servers-that-communicate,1795880262,1267,Medium,Python/1267-count-servers-that-communicate.py,2026-11-28
 Maximum Number of Items From Sale II,maximum-number-of-items-from-sale-ii,1795880190,3947,Medium,Python/3947-maximum-number-of-items-from-sale-ii.py,2026-11-28
-Process Tasks Using Servers,process-tasks-using-servers,,1882,Medium,Python/1882-process-tasks-using-servers.py,2026-11-29
-Process Restricted Friend Requests,process-restricted-friend-requests,,2076,Hard,Python/2076-process-restricted-friend-requests.py,2026-11-29
+Process Tasks Using Servers,process-tasks-using-servers,1795938235,1882,Medium,Python/1882-process-tasks-using-servers.py,2026-11-29
+Process Restricted Friend Requests,process-restricted-friend-requests,1795938111,2076,Hard,Python/2076-process-restricted-friend-requests.py,2026-11-29
