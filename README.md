@@ -138,3 +138,7 @@ More solutions will be added as I solve new problems.
 
 - [1882. Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) - [Python/1882-process-tasks-using-servers.py](Python/1882-process-tasks-using-servers.py)
 - [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) - [Python/2076-process-restricted-friend-requests.py](Python/2076-process-restricted-friend-requests.py)
+
+## Solutions Added - November 30, 2026
+
+- [2747. Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | [Python/2747-count-zero-request-servers.py](Python/2747-count-zero-request-servers.py)
