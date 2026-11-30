@@ -142,3 +142,5 @@ More solutions will be added as I solve new problems.
 ## Solutions Added - November 30, 2026
 
 - [2747. Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | [Python/2747-count-zero-request-servers.py](Python/2747-count-zero-request-servers.py)
+- [1357. Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | [Python/1357-apply-discount-every-n-orders.py](Python/1357-apply-discount-every-n-orders.py) | `2206378770`
+
