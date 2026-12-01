@@ -52,6 +52,13 @@ My C++ and Python solutions to LeetCode problems, organized by topic.
 | 3946 | Maximum Number of Items From Sale I | Dynamic Programming | Medium |
 | 3947 | Maximum Number of Items From Sale II | Greedy / Number Theory | Medium |
 
+| 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Math | Medium |
+| 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Design | Medium |
+| 1385 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Arrays | Easy |
+| 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Heap | Medium |
+| 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Union Find | Hard |
+| 2747 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | Sliding Window | Medium |
+
 ## Languages
 - C++
 - Python
@@ -145,6 +152,8 @@ More solutions will be added as I solve new problems.
 - [1357. Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | [Python/1357-apply-discount-every-n-orders.py](Python/1357-apply-discount-every-n-orders.py) | `2206378770`
 
 
-- [. Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | [Python/1385-find-the-distance-value-between-two-arrays.py](Python/1385-find-the-distance-value-between-two-arrays.py) | `1796123156`
+## Solutions Added - December 1, 2026
 
-- [. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | [Python/1201-ugly-number-iii.py](Python/1201-ugly-number-iii.py) | `1796123090`
+- [1385. Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | [Python/1385-find-the-distance-value-between-two-arrays.py](Python/1385-find-the-distance-value-between-two-arrays.py) | `1796123156`
+
+- [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | [Python/1201-ugly-number-iii.py](Python/1201-ugly-number-iii.py) | `1796123090`
