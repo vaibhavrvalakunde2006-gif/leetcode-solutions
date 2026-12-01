@@ -144,3 +144,7 @@ More solutions will be added as I solve new problems.
 - [2747. Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | [Python/2747-count-zero-request-servers.py](Python/2747-count-zero-request-servers.py)
 - [1357. Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | [Python/1357-apply-discount-every-n-orders.py](Python/1357-apply-discount-every-n-orders.py) | `2206378770`
 
+
+- [. Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | [Python/1385-find-the-distance-value-between-two-arrays.py](Python/1385-find-the-distance-value-between-two-arrays.py) | `1796123156`
+
+- [. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | [Python/1201-ugly-number-iii.py](Python/1201-ugly-number-iii.py) | `1796123090`

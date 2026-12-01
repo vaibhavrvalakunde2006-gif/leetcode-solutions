@@ -46,3 +46,5 @@ Process Tasks Using Servers,process-tasks-using-servers,1795938235,1882,Medium,P
 Process Restricted Friend Requests,process-restricted-friend-requests,1795938111,2076,Hard,Python/2076-process-restricted-friend-requests.py,2026-11-29
 "Count Zero Request Servers","count-zero-request-servers","1796033747","2747","Medium","Python/2747-count-zero-request-servers.py","2026-11-30"
 "Apply Discount Every n Orders","apply-discount-every-n-orders","1796033667","1357","Medium","Python/1357-apply-discount-every-n-orders.py","2026-11-30"
+"Find the Distance Value Between Two Arrays","find-the-distance-value-between-two-arrays","1796123156","1385","Easy","Python/1385-find-the-distance-value-between-two-arrays.py","2026-12-01"
+"Ugly Number III","ugly-number-iii","1796123090","1201","Medium","Python/1201-ugly-number-iii.py","2026-12-01"
