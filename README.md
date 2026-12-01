@@ -1,159 +1,167 @@
-﻿# LeetCode Solutions
+# LeetCode Solutions
 
-My C++ and Python solutions to LeetCode problems, organized by topic.
+A collection of my accepted LeetCode solutions, written in **C++** and **Python** and organized by topic. I use this repository to keep my solutions searchable, review common data structures and algorithms, and track my problem-solving progress.
 
-## Problems Solved
+<p align="left">
+  <a href="https://leetcode.com/u/vaibhavrvalakunde2006-gif/">LeetCode Profile</a> ·
+  <a href="https://github.com/vaibhavrvalakunde2006-gif">GitHub Profile</a>
+</p>
 
-| Problem # | Problem | Topic | Difficulty |
-|---:|---|---|---|
-| 1 | Two Sum | Hashing | Easy |
-| 2 | Add Two Numbers | Linked List | Medium |
-| 3 | Longest Substring Without Repeating Characters | Sliding Window | Medium |
-| 4 | Median of Two Sorted Arrays | Binary Search | Hard |
-| 5 | Longest Palindromic Substring | Strings | Medium |
-| 6 | Zigzag Conversion | Strings | Medium |
-| 7 | Reverse Integer | Math | Medium |
-| 8 | String to Integer (atoi) | Strings | Medium |
-| 9 | Palindrome Number | Math | Easy |
-| 10 | Regular Expression Matching | Dynamic Programming | Hard |
-| 11 | Container With Most Water | Two Pointers | Medium |
-| 12 | Integer to Roman | Strings | Medium |
-| 13 | Roman to Integer | Strings | Easy |
-| 14 | Longest Common Prefix | Strings | Easy |
-| 15 | 3Sum | Two Pointers | Medium |
-| 16 | 3Sum Closest | Two Pointers | Medium |
-| 17 | Letter Combinations of a Phone Number | Backtracking | Medium |
-| 23 | Merge k Sorted Lists | Heap | Hard |
-| 25 | Reverse Nodes in k-Group | Linked List | Hard |
-| 125 | Valid Palindrome | Two Pointers | Easy |
-| 217 | Contains Duplicate | Hashing | Easy |
-| 242 | Valid Anagram | Hashing | Easy |
-| 453 | Minimum Moves to Equal Array Elements | Arrays | Easy |
-| 462 | Minimum Moves to Equal Array Elements II | Sorting | Medium |
-| 1267 | Count Servers that Communicate | Arrays | Medium |
-| 1352 | Product of the Last K Numbers | Arrays | Medium |
-| 1524 | Number of Sub-arrays With Odd Sum | Prefix Sum | Medium |
-| 2124 | Check if All A's Appears Before All B's | Strings | Easy |
-| 2243 | Calculate Digit Sum of a String | Strings | Easy |
-| 2567 | Minimum Score by Changing Two Elements | Sorting | Medium |
-| 2911 | Minimum Changes to Make K Semi-palindromes | Dynamic Programming | Hard |
-| 2914 | Minimum Number of Changes to Make Binary String Beautiful | Strings | Medium |
-| 3041 | Maximize Consecutive Elements in an Array After Modification | Arrays | Medium |
-| 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | Arrays | Easy |
-| 3331 | Find Subtree Sizes After Changes | Trees | Medium |
-| 3364 | Minimum Positive Sum Subarray | Arrays | Easy |
-| 3411 | Maximum Subarray With Equal Products | Arrays | Easy |
-| 3420 | Count Non-Decreasing Subarrays After K Operations | Sliding Window | Hard |
-| 3789 | Minimum Cost to Acquire Required Items | Math | Medium |
-| 3360 | Stone Removal Game | Game Theory | Easy |
-| 3693 | Climbing Stairs II | Dynamic Programming | Medium |
-| 3934 | Smallest Unique Subarray | Arrays | TBD |
-| 1606 | Find Servers That Handled Most Number of Requests | Heap / Fenwick Tree | Hard |
-| 3946 | Maximum Number of Items From Sale I | Dynamic Programming | Medium |
-| 3947 | Maximum Number of Items From Sale II | Greedy / Number Theory | Medium |
+## Repository at a glance
 
-| 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Math | Medium |
-| 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Design | Medium |
-| 1385 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Arrays | Easy |
-| 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Heap | Medium |
-| 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Union Find | Hard |
-| 2747 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | Sliding Window | Medium |
+| Detail | Count / Information |
+|---|---:|
+| Solutions tracked | **51** |
+| C++ solutions | **35** |
+| Python solutions | **16** |
+| Languages | C++, Python |
+| Organization | Topic-based folders |
+| Submission history | `solved-problems.csv` |
 
-## Languages
-- C++
-- Python
+The counts above reflect the solution source files currently committed to this repository.
 
-## Repository Structure
+## Contents
 
-- Arrays/
-- Binary-Search/
-- Dynamic-Programming/
-- Hashing/
-- Heap/
-- Linked-List/
-- Math/
-- Python/
-- Prefix-Sum/
-- Sliding-Window/
-- Sorting/
-- Strings/
-- Two-Pointers/
-- Trees/
+- [Solutions index](#solutions-index)
+- [Languages and topics](#languages-and-topics)
+- [Repository structure](#repository-structure)
+- [Submission history](#submission-history)
+- [How to use this repository](#how-to-use-this-repository)
+- [Maintaining the collection](#maintaining-the-collection)
 
-## Goal
+## Solutions index
 
-- Improve Data Structures and Algorithms skills.
-- Learn efficient approaches and complexity analysis.
-- Maintain a record of problem-solving practice.
+Each problem links to its LeetCode statement and its solution file in this repository.
 
-More solutions will be added as I solve new problems.
+| # | Problem | Difficulty | Topic | Language | Solution |
+|---:|---|---|---|---|---|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hashing | C++ | [View](Hashing/0001-two-sum.cpp) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List | C++ | [View](Linked-List/0002-add-two-numbers.cpp) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window | C++ | [View](Sliding-Window/0003-longest-substring-without-repeating-characters.cpp) |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | Binary Search | C++ | [View](Binary-Search/0004-median-of-two-sorted-arrays.cpp) |
+| 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Strings | C++ | [View](Strings/0005-longest-palindromic-substring.cpp) |
+| 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | Strings | C++ | [View](Strings/0006-zigzag-conversion.cpp) |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math | C++ | [View](Math/0007-reverse-integer.cpp) |
+| 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | Strings | C++ | [View](Strings/0008-string-to-integer-atoi.cpp) |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | C++ | [View](Math/0009-palindrome-number.cpp) |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Dynamic Programming | C++ | [View](Dynamic-Programming/0010-regular-expression-matching.cpp) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two Pointers | C++ | [View](Two-Pointers/0011-container-with-most-water.cpp) |
+| 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | Strings | C++ | [View](Strings/0012-integer-to-roman.cpp) |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Strings | C++ | [View](Strings/0013-roman-to-integer.cpp) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Strings | C++ | [View](Strings/0014-longest-common-prefix.cpp) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Two Pointers | C++ | [View](Arrays/0015-3sum.cpp) |
+| 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | Two Pointers | C++ | [View](Two-Pointers/0016-3sum-closest.cpp) |
+| 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | Backtracking | C++ | [View](Backtracking/0017-letter-combinations-of-a-phone-number.cpp) |
+| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Heap | C++ | [View](Heap/0023-merge-k-sorted-lists.cpp) |
+| 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List | C++ | [View](Linked-List/0025-reverse-nodes-in-k-group.cpp) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers | C++ | [View](Two-Pointers/0125-valid-palindrome.cpp) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hashing | C++ | [View](Hashing/0217-contains-duplicate.cpp) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hashing | C++ | [View](Hashing/0242-valid-anagram.cpp) |
+| 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | Easy | Arrays | C++ | [View](Arrays/0453-minimum-moves-to-equal-array-elements.cpp) |
+| 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Medium | Sorting | C++ | [View](Arrays/0462-minimum-moves-ii.cpp) |
+| 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Math | Python | [View](Python/1201-ugly-number-iii.py) |
+| 1267 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | Medium | Arrays | Python | [View](Python/1267-count-servers-that-communicate.py) |
+| 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | Arrays | C++ | [View](Arrays/1352-product-of-the-last-k-numbers.cpp) |
+| 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | Design | Python | [View](Python/1357-apply-discount-every-n-orders.py) |
+| 1385 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | Arrays | Python | [View](Python/1385-find-the-distance-value-between-two-arrays.py) |
+| 1524 | [Number of Sub-arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Medium | Prefix Sum | C++ | [View](Prefix-Sum/1524-number-of-sub-arrays-with-odd-sum.cpp) |
+| 1606 | [Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | Hard | Heap / Fenwick Tree | Python | [View](Python/1606-find-servers-that-handled-most-number-of-requests.py) |
+| 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | Heap | Python | [View](Python/1882-process-tasks-using-servers.py) |
+| 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Union Find | Python | [View](Python/2076-process-restricted-friend-requests.py) |
+| 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | Strings | C++ | [View](Strings/2124-check-if-all-as-appears-before-all-bs.cpp) |
+| 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Easy | Strings | C++ | [View](Strings/2243-calculate-digit-sum-of-a-string.cpp) |
+| 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Medium | Sorting | C++ | [View](Sorting/2567-minimum-score-by-changing-two-elements.cpp) |
+| 2747 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | Medium | Sliding Window | Python | [View](Python/2747-count-zero-request-servers.py) |
+| 2911 | [Minimum Changes to Make K Semi-palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | Hard | Dynamic Programming | C++ | [View](Dynamic-Programming/2911-minimum-changes-to-make-k-semi-palindromes.cpp) |
+| 2914 | [Minimum Number of Changes to Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | Strings | C++ | [View](Strings/2914-minimum-number-of-changes-to-make-binary-string-beautiful.cpp) |
+| 3041 | [Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | Medium | Arrays | C++ | [View](Arrays/3041-maximize-consecutive-elements-after-modification.cpp) |
+| 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy | Arrays | Python | [View](Arrays/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py) |
+| 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | Medium | Trees | C++ | [View](Trees/3331-find-subtree-sizes-after-changes.cpp) |
+| 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | Game Theory | Python | [View](Python/3360-stone-removal-game.py) |
+| 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Easy | Arrays | Python | [View](Python/3364-minimum-positive-sum-subarray.py) |
+| 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | Arrays | C++ | [View](Arrays/3411-maximum-subarray-with-equal-products.cpp) |
+| 3420 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | Hard | Sliding Window | Python | [View](Python/3420-count-non-decreasing-subarrays-after-k-operations.py) |
+| 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium | Dynamic Programming | Python | [View](Dynamic-Programming/3693-climbing-stairs-ii.py) |
+| 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Math | Python | [View](Python/3789-minimum-cost-to-acquire-required-items.py) |
+| 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | TBD | Arrays | C++ | [View](Arrays/3934-smallest-unique-subarray.cpp) |
+| 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Dynamic Programming | Python | [View](Python/3946-maximum-number-of-items-from-sale-i.py) |
+| 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Greedy / Number Theory | Python | [View](Python/3947-maximum-number-of-items-from-sale-ii.py) |
 
-## Solutions Added Ã¢â‚¬â€ November 20, 2026
+## Languages and topics
 
-- [3041. Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) Ã¢â‚¬â€ [Arrays/3041-maximize-consecutive-elements-after-modification.cpp](Arrays/3041-maximize-consecutive-elements-after-modification.cpp)
-- [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) Ã¢â‚¬â€ [Math/0007-reverse-integer.cpp](Math/0007-reverse-integer.cpp)
-- [8. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) Ã¢â‚¬â€ [Strings/0008-string-to-integer-atoi.cpp](Strings/0008-string-to-integer-atoi.cpp)
+### Languages
 
+- **C++** — 35 solutions
+- **Python** — 16 solutions
 
+### Topic folders
 
-## Solutions Added Ã¢â‚¬â€ November 21, 2026
+The solutions are grouped into these topic folders:
 
-- [3331. Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) Ã¢â‚¬â€ [Trees/3331-find-subtree-sizes-after-changes.cpp](Trees/3331-find-subtree-sizes-after-changes.cpp) Ã¢â‚¬â€ 1795276753
-- [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) Ã¢â‚¬â€ [Strings/0012-integer-to-roman.cpp](Strings/0012-integer-to-roman.cpp) Ã¢â‚¬â€ 1795276789
-- [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) Ã¢â‚¬â€ [Strings/0013-roman-to-integer.cpp](Strings/0013-roman-to-integer.cpp) Ã¢â‚¬â€ 1795276828
+- Arrays
+- Backtracking
+- Binary Search
+- Dynamic Programming
+- Hashing
+- Heap
+- Linked List
+- Math
+- Prefix Sum
+- Sliding Window
+- Sorting
+- Strings
+- Trees
+- Two Pointers
 
-## Solutions Added Ã¢â‚¬â€ November 22, 2026
+The `Python/` directory contains additional Python solutions that are grouped by language rather than by topic.
 
-- [15. 3Sum](https://leetcode.com/problems/3sum/) Ã¢â‚¬â€ [Arrays/0015-3sum.cpp](Arrays/0015-3sum.cpp) Ã¢â‚¬â€ `1795351499`
-- [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) Ã¢â‚¬â€ [Strings/0014-longest-common-prefix.cpp](Strings/0014-longest-common-prefix.cpp) Ã¢â‚¬â€ `1795351464`
-- [2124. Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) Ã¢â‚¬â€ [Strings/2124-check-if-all-as-appears-before-all-bs.cpp](Strings/2124-check-if-all-as-appears-before-all-bs.cpp) Ã¢â‚¬â€ `1795351427`
+## Repository structure
 
+```text
+leetcode-solutions/
+├── Arrays/
+├── Backtracking/
+├── Binary-Search/
+├── Dynamic-Programming/
+├── Hashing/
+├── Heap/
+├── Linked-List/
+├── Math/
+├── Prefix-Sum/
+├── Python/
+├── Sliding-Window/
+├── Sorting/
+├── Strings/
+├── Trees/
+├── Two-Pointers/
+├── solved-problems.csv
+└── README.md
+```
 
-## Solutions Added Ã¢â‚¬â€ November 23, 2026
+## Submission history
 
-- [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) Ã¢â‚¬â€ Arrays/1352-product-of-the-last-k-numbers.cpp Ã¢â‚¬â€ `1795449462`
-- [16. 3Sum Closest](https://leetcode.com/problems/3sum-closest/) Ã¢â‚¬â€ Two-Pointers/0016-3sum-closest.cpp Ã¢â‚¬â€ `1795449538`
-- [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) Ã¢â‚¬â€ Backtracking/0017-letter-combinations-of-a-phone-number.cpp Ã¢â‚¬â€ `1795449626`
+[`solved-problems.csv`](solved-problems.csv) is the structured submission log. It records the problem title, LeetCode slug, submission timestamp, problem number, difficulty, solution file path, and submission date where available.
 
-## Solutions Added - November 24, 2026
+The solutions index above is the main browsing page; the CSV is provided for filtering, sorting, and keeping submission metadata.
 
-- [3420. Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | [Python/3420-count-non-decreasing-subarrays-after-k-operations.py](Python/3420-count-non-decreasing-subarrays-after-k-operations.py) | `1795532673`
-- [3411. Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | [Arrays/3411-maximum-subarray-with-equal-products.cpp](Arrays/3411-maximum-subarray-with-equal-products.cpp) | `1795532185`
-- [3364. Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | [Python/3364-minimum-positive-sum-subarray.py](Python/3364-minimum-positive-sum-subarray.py) | `1795532436`
-- [1524. Number of Sub-arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | [Prefix-Sum/1524-number-of-sub-arrays-with-odd-sum.cpp](Prefix-Sum/1524-number-of-sub-arrays-with-odd-sum.cpp) | `1795532256`
+## How to use this repository
 
-## Solutions Added - November 25, 2026
+1. Browse the [solutions index](#solutions-index).
+2. Open the linked source file for the problem you want to review.
+3. Open the corresponding [LeetCode problem](https://leetcode.com/problemset/) to read the statement and constraints.
+4. Use the code as a reference for studying the approach and implementation.
 
-- [3789. Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | [Python/3789-minimum-cost-to-acquire-required-items.py](Python/3789-minimum-cost-to-acquire-required-items.py) | `2203263732`
-- [3105. Longest Strictly Increasing or Strictly Decreasing Subarray](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/) | [Arrays/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py](Arrays/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py) | `2203262956`
-- [3934. Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | [Arrays/3934-smallest-unique-subarray.cpp](Arrays/3934-smallest-unique-subarray.cpp) | `2203262351`
-## Solutions Added - November 26, 2026
+These files are LeetCode solution submissions, not a single standalone application. Some files may rely on LeetCode-provided classes or function signatures.
 
-- [3360. Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | [Python/3360-stone-removal-game.py](Python/3360-stone-removal-game.py)
-- [3693. Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | [Dynamic-Programming/3693-climbing-stairs-ii.py](Dynamic-Programming/3693-climbing-stairs-ii.py)
+## Maintaining the collection
 
-## Solutions Added - November 27, 2026
+When adding a new accepted solution:
 
-- [1606. Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | [Python/1606-find-servers-that-handled-most-number-of-requests.py](Python/1606-find-servers-that-handled-most-number-of-requests.py)
-- [3946. Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [Python/3946-maximum-number-of-items-from-sale-i.py](Python/3946-maximum-number-of-items-from-sale-i.py)
+1. Add the source file to the appropriate topic folder, or to `Python/` when using the language-based layout.
+2. Add one row to the solutions index with the problem number, title, difficulty, topic, language, and source path.
+3. Add or update the corresponding record in `solved-problems.csv`, including the submission timestamp and date when available.
+4. Keep file names consistent: problem number followed by a short, descriptive problem slug.
 
-## Solutions Added - November 28, 2026
+---
 
-- [1267. Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | [Python/1267-count-servers-that-communicate.py](Python/1267-count-servers-that-communicate.py) | `1795880262`
-- [3947. Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [Python/3947-maximum-number-of-items-from-sale-ii.py](Python/3947-maximum-number-of-items-from-sale-ii.py) | `1795880190`
-## Solutions Added - November 29, 2026
-
-- [1882. Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) - [Python/1882-process-tasks-using-servers.py](Python/1882-process-tasks-using-servers.py)
-- [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) - [Python/2076-process-restricted-friend-requests.py](Python/2076-process-restricted-friend-requests.py)
-
-## Solutions Added - November 30, 2026
-
-- [2747. Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | [Python/2747-count-zero-request-servers.py](Python/2747-count-zero-request-servers.py)
-- [1357. Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | [Python/1357-apply-discount-every-n-orders.py](Python/1357-apply-discount-every-n-orders.py) | `2206378770`
-
-
-## Solutions Added - December 1, 2026
-
-- [1385. Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | [Python/1385-find-the-distance-value-between-two-arrays.py](Python/1385-find-the-distance-value-between-two-arrays.py) | `1796123156`
-
-- [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | [Python/1201-ugly-number-iii.py](Python/1201-ugly-number-iii.py) | `1796123090`
+*This repository is a personal record of LeetCode practice. The index and counts are updated as solutions are added.*
