@@ -48,3 +48,5 @@ Process Restricted Friend Requests,process-restricted-friend-requests,1795938111
 "Apply Discount Every n Orders","apply-discount-every-n-orders","1796033667","1357","Medium","Python/1357-apply-discount-every-n-orders.py","2026-11-30"
 "Find the Distance Value Between Two Arrays","find-the-distance-value-between-two-arrays","1796123156","1385","Easy","Python/1385-find-the-distance-value-between-two-arrays.py","2026-12-01"
 "Ugly Number III","ugly-number-iii","1796123090","1201","Medium","Python/1201-ugly-number-iii.py","2026-12-01"
+"Smallest String With Swaps","smallest-string-with-swaps","1796223424","1202","Medium","Python/1202-smallest-string-with-swaps.py","2026-12-02"
+"Minimum Operations to Make Elements Within K Subarrays Equal","minimum-operations-to-make-elements-within-k-subarrays-equal","1796223502","3505","Hard","Python/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py","2026-12-02"

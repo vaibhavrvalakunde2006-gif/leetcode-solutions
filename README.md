@@ -11,9 +11,9 @@ A collection of my accepted LeetCode solutions, written in **C++** and **Python*
 
 | Detail | Count / Information |
 |---|---:|
-| Solutions tracked | **51** |
+| Solutions tracked | **53** |
 | C++ solutions | **35** |
-| Python solutions | **16** |
+| Python solutions | **18** |
 | Languages | C++, Python |
 | Organization | Topic-based folders |
 | Submission history | `solved-problems.csv` |
@@ -60,6 +60,7 @@ Each problem links to its LeetCode statement and its solution file in this repos
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | Easy | Arrays | C++ | [View](Arrays/0453-minimum-moves-to-equal-array-elements.cpp) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Medium | Sorting | C++ | [View](Arrays/0462-minimum-moves-ii.cpp) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Math | Python | [View](Python/1201-ugly-number-iii.py) |
+| 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | Union Find | Python | [View](Python/1202-smallest-string-with-swaps.py) |
 | 1267 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | Medium | Arrays | Python | [View](Python/1267-count-servers-that-communicate.py) |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | Arrays | C++ | [View](Arrays/1352-product-of-the-last-k-numbers.cpp) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | Design | Python | [View](Python/1357-apply-discount-every-n-orders.py) |
@@ -81,6 +82,7 @@ Each problem links to its LeetCode statement and its solution file in this repos
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Easy | Arrays | Python | [View](Python/3364-minimum-positive-sum-subarray.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | Arrays | C++ | [View](Arrays/3411-maximum-subarray-with-equal-products.cpp) |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | Hard | Sliding Window | Python | [View](Python/3420-count-non-decreasing-subarrays-after-k-operations.py) |
+| 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | Sliding Window / DP | Python | [View](Python/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py) |
 | 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium | Dynamic Programming | Python | [View](Dynamic-Programming/3693-climbing-stairs-ii.py) |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Math | Python | [View](Python/3789-minimum-cost-to-acquire-required-items.py) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | TBD | Arrays | C++ | [View](Arrays/3934-smallest-unique-subarray.cpp) |
@@ -92,7 +94,7 @@ Each problem links to its LeetCode statement and its solution file in this repos
 ### Languages
 
 - **C++** — 35 solutions
-- **Python** — 16 solutions
+- **Python** — 18 solutions
 
 ### Topic folders
 
