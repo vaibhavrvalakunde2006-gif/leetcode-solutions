@@ -50,3 +50,6 @@ Process Restricted Friend Requests,process-restricted-friend-requests,1795938111
 "Ugly Number III","ugly-number-iii","1796123090","1201","Medium","Python/1201-ugly-number-iii.py","2026-12-01"
 "Smallest String With Swaps","smallest-string-with-swaps","1796223424","1202","Medium","Python/1202-smallest-string-with-swaps.py","2026-12-02"
 "Minimum Operations to Make Elements Within K Subarrays Equal","minimum-operations-to-make-elements-within-k-subarrays-equal","1796223502","3505","Hard","Python/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py","2026-12-02"
+
+"Text Justification","text-justification","1796309664","68","Hard","Python/text-justification.py","2026-12-03"
+"Sort Items by Groups Respecting Dependencies","sort-items-by-groups-respecting-dependencies","1796309577","1203","Hard","Python/sort-items-by-groups-respecting-dependencies.py","2026-12-03"

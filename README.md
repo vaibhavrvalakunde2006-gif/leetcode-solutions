@@ -89,6 +89,9 @@ Each problem links to its LeetCode statement and its solution file in this repos
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Dynamic Programming | Python | [View](Python/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Greedy / Number Theory | Python | [View](Python/3947-maximum-number-of-items-from-sale-ii.py) |
 
+
+68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Greedy / Strings | Python | [View](Python/text-justification.py)
+1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | Graph / Topological Sort | Python | [View](Python/sort-items-by-groups-respecting-dependencies.py)
 ## Languages and topics
 
 ### Languages
