@@ -1,14 +1,14 @@
 # LeetCode Solutions
 
-My accepted LeetCode solutions in C++ and Python.
+My collection of accepted LeetCode solutions in C++ and Python.
 
 ## Repository Statistics
 
 | Metric | Count |
 |---|---:|
-| Total problems | **52** |
-| C++ solutions | **34** |
-| Python solutions | **18** |
+| Total solutions | **55** |
+| C++ solutions | **35** |
+| Python solutions | **20** |
 
 ## Complete Solutions Index
 
@@ -57,6 +57,7 @@ My accepted LeetCode solutions in C++ and Python.
 | 2911 | [Minimum Changes to Make K Semi-palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | Hard | C++ | [View](Dynamic-Programming/2911-minimum-changes-to-make-k-semi-palindromes.cpp) | 2026-11-19 |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | C++ | [View](Strings/2914-minimum-number-of-changes-to-make-binary-string-beautiful.cpp) | 2026-11-18 |
 | 3041 | [Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | Medium | C++ | [View](Arrays/3041-maximize-consecutive-elements-after-modification.cpp) | 2026-11-20 |
+| 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy | Python | [View](Arrays/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py) | — |
 | 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | Medium | C++ | [View](Trees/3331-find-subtree-sizes-after-changes.cpp) | 2026-11-21 |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | Python | [View](Python/3360-stone-removal-game.py) | 2026-11-26 |
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Easy | Python | [View](Python/3364-minimum-positive-sum-subarray.py) | 2026-11-24 |
@@ -64,31 +65,20 @@ My accepted LeetCode solutions in C++ and Python.
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | Hard | Python | [View](Python/3420-count-non-decreasing-subarrays-after-k-operations.py) | 2026-11-24 |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | Python | [View](Python/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py) | 2026-12-02 |
 | 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium | Python | [View](Dynamic-Programming/3693-climbing-stairs-ii.py) | 2026-11-26 |
+| 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Python | [View](Python/3789-minimum-cost-to-acquire-required-items.py) | — |
+| 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | C++ | [View](Arrays/3934-smallest-unique-subarray.cpp) | — |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Python | [View](Python/3946-maximum-number-of-items-from-sale-i.py) | 2026-11-27 |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Python | [View](Python/3947-maximum-number-of-items-from-sale-ii.py) | 2026-11-28 |
 
-## Repository Structure
+## Submission History
 
-- `Arrays/`
-- `Binary-Search/`
-- `Dynamic-Programming/`
-- `Hashing/`
-- `Heap/`
-- `Linked-List/`
-- `Math/`
-- `Python/`
-- `Prefix-Sum/`
-- `Sliding-Window/`
-- `Sorting/`
-- `Strings/`
-- `Trees/`
-- `solved-problems.csv` — submission history
+See [solved-problems.csv](solved-problems.csv) for the complete submission data, including timestamps.
 
 ## Profiles
 
-- [LeetCode](https://leetcode.com/u/vaibhavrvalakunde2006-gif/)
-- [GitHub](https://github.com/vaibhavrvalakunde2006-gif)
+- [LeetCode Profile](https://leetcode.com/u/vaibhavrvalakunde2006-gif/)
+- [GitHub Profile](https://github.com/vaibhavrvalakunde2006-gif)
 
 ---
 
-Updated automatically from `solved-problems.csv`.
+The solutions index is generated from `solved-problems.csv`.
