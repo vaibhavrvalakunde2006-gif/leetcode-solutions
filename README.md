@@ -11,9 +11,9 @@ A collection of my accepted LeetCode solutions, written in **C++** and **Python*
 
 | Detail | Count / Information |
 |---|---:|
-| Solutions tracked | **53** |
+| Solutions tracked | **55** |
 | C++ solutions | **35** |
-| Python solutions | **18** |
+| Python solutions | **20** |
 | Languages | C++, Python |
 | Organization | Topic-based folders |
 | Submission history | `solved-problems.csv` |
