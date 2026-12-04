@@ -70,6 +70,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Python | [View](Python/3946-maximum-number-of-items-from-sale-i.py) | 2026-11-27 |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Python | [View](Python/3947-maximum-number-of-items-from-sale-ii.py) | 2026-11-28 |
 
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Python | [View](Python/3884-first-matching-character-from-both-ends.py) | 2026-12-04 |
+| 3665 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Medium | Python | [View](Python/3665-twisted-mirror-path-count.py) | 2026-12-04 |
+
 ## Submission History
 
 See [solved-problems.csv](solved-problems.csv) for the complete submission data, including timestamps.

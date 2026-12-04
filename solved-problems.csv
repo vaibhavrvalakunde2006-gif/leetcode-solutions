@@ -54,3 +54,6 @@
 "Smallest Unique Subarray","smallest-unique-subarray","1795615428","3934","Hard","Arrays/3934-smallest-unique-subarray.cpp","2026-11-25"
 "Maximum Number of Items From Sale I","maximum-number-of-items-from-sale-i","1795750585","3946","Medium","Python/3946-maximum-number-of-items-from-sale-i.py","2026-11-27"
 "Maximum Number of Items From Sale II","maximum-number-of-items-from-sale-ii","1795880190","3947","Medium","Python/3947-maximum-number-of-items-from-sale-ii.py","2026-11-28"
+
+"First Matching Character From Both Ends","first-matching-character-from-both-ends","1796396540","3884","Easy","Python/3884-first-matching-character-from-both-ends.py","2026-12-04"
+"Twisted Mirror Path Count","twisted-mirror-path-count","1796396805","3665","Medium","Python/3665-twisted-mirror-path-count.py","2026-12-04"
