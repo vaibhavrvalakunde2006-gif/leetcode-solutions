@@ -8,7 +8,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 |---|---:|
 | Total solutions | **55** |
 | C++ solutions | **35** |
-| Python solutions | **20** |
+| Python solutions | **22** |
 
 ## Complete Solutions Index
 
