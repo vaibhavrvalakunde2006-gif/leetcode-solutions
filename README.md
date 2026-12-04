@@ -6,7 +6,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **55** |
+| Total solutions | **57** |
 | C++ solutions | **35** |
 | Python solutions | **22** |
 
