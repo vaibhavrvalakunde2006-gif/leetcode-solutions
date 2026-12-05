@@ -1,4 +1,4 @@
-# LeetCode Solutions
+﻿# LeetCode Solutions
 
 My collection of accepted LeetCode solutions in C++ and Python.
 
@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **57** |
+| Total solutions | **59** |
 | C++ solutions | **35** |
-| Python solutions | **22** |
+| Python solutions | **24** |
 
 ## Complete Solutions Index
 
@@ -31,6 +31,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | C++ | [View](Arrays/0015-3sum.cpp) | 2026-11-22 |
 | 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | C++ | [View](Two-Pointers/0016-3sum-closest.cpp) | 2026-11-23 |
 | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | C++ | [View](Backtracking/0017-letter-combinations-of-a-phone-number.cpp) | 2026-11-23 |
+| 18 | [4Sum](https://leetcode.com/problems/4sum/) | Medium | Python | [View](Python/0018-4sum.py) | 2026-12-05 |
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | C++ | [View](Heap/0023-merge-k-sorted-lists.cpp) | 2026-11-16 |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | C++ | [View](Linked-List/0025-reverse-nodes-in-k-group.cpp) | 2026-11-17 |
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Python | [View](Python/text-justification.py) | 2026-12-03 |
@@ -64,6 +65,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | C++ | [View](Arrays/3411-maximum-subarray-with-equal-products.cpp) | 2026-11-24 |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | Hard | Python | [View](Python/3420-count-non-decreasing-subarrays-after-k-operations.py) | 2026-11-24 |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | Python | [View](Python/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py) | 2026-12-02 |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | Python | [View](Python/3561-resulting-string-after-adjacent-removals.py) | 2026-12-05 |
 | 3665 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Medium | Python | [View](Python/3665-twisted-mirror-path-count.py) | 2026-12-04 |
 | 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium | Python | [View](Dynamic-Programming/3693-climbing-stairs-ii.py) | 2026-11-26 |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Python | [View](Python/3789-minimum-cost-to-acquire-required-items.py) | 2026-11-25 |
