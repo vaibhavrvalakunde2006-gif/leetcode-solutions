@@ -1,4 +1,4 @@
-﻿# LeetCode Solutions
+# LeetCode Solutions
 
 My collection of accepted LeetCode solutions in C++ and Python.
 
@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **59** |
+| Total solutions | **61** |
 | C++ solutions | **35** |
-| Python solutions | **24** |
+| Python solutions | **26** |
 
 ## Complete Solutions Index
 
@@ -51,6 +51,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 1606 | [Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | Hard | Python | [View](Python/1606-find-servers-that-handled-most-number-of-requests.py) | 2026-11-27 |
 | 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | Python | [View](Python/1882-process-tasks-using-servers.py) | 2026-11-29 |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Python | [View](Python/2076-process-restricted-friend-requests.py) | 2026-11-29 |
+| 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | Python | [View](Python/2097-valid-arrangement-of-pairs.py) | 2026-12-06 |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | C++ | [View](Strings/2124-check-if-all-as-appears-before-all-bs.cpp) | 2026-11-22 |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Easy | C++ | [View](Strings/2243-calculate-digit-sum-of-a-string.cpp) | 2026-11-19 |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Medium | C++ | [View](Sorting/2567-minimum-score-by-changing-two-elements.cpp) | 2026-11-19 |
@@ -68,11 +69,13 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | Python | [View](Python/3561-resulting-string-after-adjacent-removals.py) | 2026-12-05 |
 | 3665 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Medium | Python | [View](Python/3665-twisted-mirror-path-count.py) | 2026-12-04 |
 | 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium | Python | [View](Dynamic-Programming/3693-climbing-stairs-ii.py) | 2026-11-26 |
+| 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Easy | Python | [View](Python/3736-minimum-moves-to-equal-array-elements-iii.py) | 2026-12-06 |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Python | [View](Python/3789-minimum-cost-to-acquire-required-items.py) | 2026-11-25 |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Python | [View](Python/3884-first-matching-character-from-both-ends.py) | 2026-12-04 |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | C++ | [View](Arrays/3934-smallest-unique-subarray.cpp) | 2026-11-25 |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Python | [View](Python/3946-maximum-number-of-items-from-sale-i.py) | 2026-11-27 |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Python | [View](Python/3947-maximum-number-of-items-from-sale-ii.py) | 2026-11-28 |
+
 ## Submission History
 
 See [solved-problems.csv](solved-problems.csv) for the complete submission data, including timestamps.
