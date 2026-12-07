@@ -1,4 +1,4 @@
-﻿class Solution:
+class Solution:
     def minimumBuckets(self, hamsters: str) -> int:
         buckets = 0
         n = len(hamsters)

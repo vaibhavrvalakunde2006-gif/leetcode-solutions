@@ -1,4 +1,4 @@
-﻿# LeetCode Solutions
+# LeetCode Solutions
 
 My collection of accepted LeetCode solutions in C++ and Python.
 

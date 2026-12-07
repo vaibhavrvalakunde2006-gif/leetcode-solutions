@@ -1,4 +1,4 @@
-﻿"title","titleSlug","timestamp","number","difficulty","file","date"
+"title","titleSlug","timestamp","number","difficulty","file","date"
 "Two Sum","two-sum","1793560329","1","Easy","Hashing/0001-two-sum.cpp","2026-11-02"
 "Add Two Numbers","add-two-numbers","1794925475","2","Medium","Linked-List/0002-add-two-numbers.cpp","2026-11-17"
 "Longest Substring Without Repeating Characters","longest-substring-without-repeating-characters","1794925560","3","Medium","Sliding-Window/0003-longest-substring-without-repeating-characters.cpp","2026-11-17"
