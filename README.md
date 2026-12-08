@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **63** |
+| Total solutions | **65** |
 | C++ solutions | **35** |
-| Python solutions | **28** |
+| Python solutions | **30** |
 
 ## Complete Solutions Index
 
@@ -33,6 +33,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | C++ | [View](Backtracking/0017-letter-combinations-of-a-phone-number.cpp) | 2026-11-23 |
 | 18 | [4Sum](https://leetcode.com/problems/4sum/) | Medium | Python | [View](Python/0018-4sum.py) | 2026-12-05 |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-list/) | Medium | Python | [View](Python/0019-remove-nth-node-from-end-of-list.py) | 2026-12-07 |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Python | [View](Python/0020-valid-parentheses.py) | 2026-12-08 |
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | C++ | [View](Heap/0023-merge-k-sorted-lists.cpp) | 2026-11-16 |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | C++ | [View](Linked-List/0025-reverse-nodes-in-k-group.cpp) | 2026-11-17 |
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Python | [View](Python/text-justification.py) | 2026-12-03 |
@@ -56,6 +57,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | Python | [View](Python/2097-valid-arrangement-of-pairs.py) | 2026-12-06 |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | C++ | [View](Strings/2124-check-if-all-as-appears-before-all-bs.cpp) | 2026-11-22 |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Easy | C++ | [View](Strings/2243-calculate-digit-sum-of-a-string.cpp) | 2026-11-19 |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Python | [View](Python/2256-minimum-average-difference.py) | 2026-12-08 |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Medium | C++ | [View](Sorting/2567-minimum-score-by-changing-two-elements.cpp) | 2026-11-19 |
 | 2747 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | Medium | Python | [View](Python/2747-count-zero-request-servers.py) | 2026-11-30 |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | Hard | C++ | [View](Dynamic-Programming/2911-minimum-changes-to-make-k-semi-palindromes.cpp) | 2026-11-19 |
