@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **69** |
+| Total solutions | **71** |
 | C++ solutions | **35** |
-| Python solutions | **34** |
+| Python solutions | **36** |
 
 ## Complete Solutions Index
 
@@ -35,6 +35,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Python | [View](Python/0019-remove-nth-node-from-end-of-list.py) | 2026-12-07 |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Python | [View](Python/0020-valid-parentheses.py) | 2026-12-08 |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Python | [View](Python/0021-merge-two-sorted-lists.py) | 2026-12-09 |
+| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Python | [View](Python/0022-generate-parentheses.py) | 2026-12-11 |
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | C++ | [View](Heap/0023-merge-k-sorted-lists.cpp) | 2026-11-16 |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | C++ | [View](Linked-List/0025-reverse-nodes-in-k-group.cpp) | 2026-11-17 |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Python | [View](Arrays/0026-remove-duplicates-from-sorted-array.py) | 2026-12-10 |
@@ -83,6 +84,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | C++ | [View](Arrays/3934-smallest-unique-subarray.cpp) | 2026-11-25 |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Python | [View](Python/3946-maximum-number-of-items-from-sale-i.py) | 2026-11-27 |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Python | [View](Python/3947-maximum-number-of-items-from-sale-ii.py) | 2026-11-28 |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | Python | [View](Python/3983-subsequence-after-one-replacement.py) | 2026-12-11 |
 
 ## Submission History
 
