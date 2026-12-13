@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **73** |
+| Total solutions | **75** |
 | C++ solutions | **35** |
-| Python solutions | **38** |
+| Python solutions | **40** |
 
 ## Complete Solutions Index
 
@@ -37,6 +37,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Python | [View](Python/0021-merge-two-sorted-lists.py) | 2026-12-09 |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Python | [View](Python/0022-generate-parentheses.py) | 2026-12-11 |
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | C++ | [View](Heap/0023-merge-k-sorted-lists.cpp) | 2026-11-16 |
+| 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | Python | [View](Linked-List/0024-swap-nodes-in-pairs.py) | 2026-12-13 |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | C++ | [View](Linked-List/0025-reverse-nodes-in-k-group.cpp) | 2026-11-17 |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Python | [View](Arrays/0026-remove-duplicates-from-sorted-array.py) | 2026-12-10 |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Python | [View](Arrays/0027-remove-element.py) | 2026-12-12 |
@@ -55,6 +56,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 1385 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | Python | [View](Python/1385-find-the-distance-value-between-two-arrays.py) | 2026-12-01 |
 | 1524 | [Number of Sub-arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Medium | C++ | [View](Prefix-Sum/1524-number-of-sub-arrays-with-odd-sum.cpp) | 2026-11-24 |
 | 1606 | [Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | Hard | Python | [View](Python/1606-find-servers-that-handled-most-number-of-requests.py) | 2026-11-27 |
+| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | Python | [View](Python/1844-replace-all-digits-with-characters.py) | 2026-12-13 |
 | 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | Python | [View](Python/1882-process-tasks-using-servers.py) | 2026-11-29 |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Python | [View](Python/2076-process-restricted-friend-requests.py) | 2026-11-29 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | Python | [View](Python/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) | 2026-12-07 |
@@ -87,6 +89,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Python | [View](Python/3946-maximum-number-of-items-from-sale-i.py) | 2026-11-27 |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Python | [View](Python/3947-maximum-number-of-items-from-sale-ii.py) | 2026-11-28 |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | Python | [View](Python/3983-subsequence-after-one-replacement.py) | 2026-12-11 |
+
 
 ## Submission History
 
