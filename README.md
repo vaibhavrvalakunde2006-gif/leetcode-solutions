@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **75** |
+| Total solutions | **77** |
 | C++ solutions | **35** |
-| Python solutions | **40** |
+| Python solutions | **42** |
 
 ## Complete Solutions Index
 
@@ -41,6 +41,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | C++ | [View](Linked-List/0025-reverse-nodes-in-k-group.cpp) | 2026-11-17 |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Python | [View](Arrays/0026-remove-duplicates-from-sorted-array.py) | 2026-12-10 |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Python | [View](Arrays/0027-remove-element.py) | 2026-12-12 |
+| 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Python | [View](Python/0045-jump-game-ii.py) | 2026-12-14 |
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Python | [View](Python/text-justification.py) | 2026-12-03 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | C++ | [View](Two-Pointers/0125-valid-palindrome.cpp) | 2026-11-04 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | C++ | [View](Hashing/0217-contains-duplicate.cpp) | 2026-11-02 |
@@ -60,6 +61,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | Python | [View](Python/1882-process-tasks-using-servers.py) | 2026-11-29 |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Python | [View](Python/2076-process-restricted-friend-requests.py) | 2026-11-29 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | Python | [View](Python/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) | 2026-12-07 |
+| 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Medium | Python | [View](Python/2088-count-fertile-pyramids-in-a-land.py) | 2026-12-14 |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | Python | [View](Python/2097-valid-arrangement-of-pairs.py) | 2026-12-06 |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | C++ | [View](Strings/2124-check-if-all-as-appears-before-all-bs.cpp) | 2026-11-22 |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Easy | C++ | [View](Strings/2243-calculate-digit-sum-of-a-string.cpp) | 2026-11-19 |
