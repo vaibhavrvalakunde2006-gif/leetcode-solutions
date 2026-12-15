@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **77** |
+| Total solutions | **79** |
 | C++ solutions | **35** |
-| Python solutions | **42** |
+| Python solutions | **44** |
 
 ## Complete Solutions Index
 
@@ -41,6 +41,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | C++ | [View](Linked-List/0025-reverse-nodes-in-k-group.cpp) | 2026-11-17 |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Python | [View](Arrays/0026-remove-duplicates-from-sorted-array.py) | 2026-12-10 |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Python | [View](Arrays/0027-remove-element.py) | 2026-12-12 |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Python | [View](Python/0028-find-the-index-of-the-first-occurrence-in-a-string.py) | 2026-12-15 |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Python | [View](Python/0045-jump-game-ii.py) | 2026-12-14 |
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Python | [View](Python/text-justification.py) | 2026-12-03 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | C++ | [View](Two-Pointers/0125-valid-palindrome.cpp) | 2026-11-04 |
@@ -59,6 +60,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 1606 | [Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | Hard | Python | [View](Python/1606-find-servers-that-handled-most-number-of-requests.py) | 2026-11-27 |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | Python | [View](Python/1844-replace-all-digits-with-characters.py) | 2026-12-13 |
 | 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | Python | [View](Python/1882-process-tasks-using-servers.py) | 2026-11-29 |
+| 1990 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Python | [View](Python/1990-find-all-groups-of-farmland.py) | 2026-12-15 |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Python | [View](Python/2076-process-restricted-friend-requests.py) | 2026-11-29 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | Python | [View](Python/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) | 2026-12-07 |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Medium | Python | [View](Python/2088-count-fertile-pyramids-in-a-land.py) | 2026-12-14 |
