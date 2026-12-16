@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **79** |
+| Total solutions | **81** |
 | C++ solutions | **35** |
-| Python solutions | **44** |
+| Python solutions | **46** |
 
 ## Complete Solutions Index
 
@@ -42,6 +42,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Python | [View](Arrays/0026-remove-duplicates-from-sorted-array.py) | 2026-12-10 |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Python | [View](Arrays/0027-remove-element.py) | 2026-12-12 |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Python | [View](Python/0028-find-the-index-of-the-first-occurrence-in-a-string.py) | 2026-12-15 |
+| 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | Python | [View](Python/0029-divide-two-integers.py) | 2026-12-16 |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Python | [View](Python/0045-jump-game-ii.py) | 2026-12-14 |
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Python | [View](Python/text-justification.py) | 2026-12-03 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | C++ | [View](Two-Pointers/0125-valid-palindrome.cpp) | 2026-11-04 |
@@ -87,6 +88,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium | Python | [View](Dynamic-Programming/3693-climbing-stairs-ii.py) | 2026-11-26 |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | Python | [View](Arrays/3732-maximum-product-of-three-elements-after-one-replacement.py) | 2026-12-12 |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Easy | Python | [View](Python/3736-minimum-moves-to-equal-array-elements-iii.py) | 2026-12-06 |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | Python | [View](Python/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) | 2026-12-16 |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Python | [View](Python/3789-minimum-cost-to-acquire-required-items.py) | 2026-11-25 |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Python | [View](Python/3884-first-matching-character-from-both-ends.py) | 2026-12-04 |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | C++ | [View](Arrays/3934-smallest-unique-subarray.cpp) | 2026-11-25 |
