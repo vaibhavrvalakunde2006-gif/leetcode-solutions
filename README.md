@@ -45,7 +45,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | Python | [View](Python/0029-divide-two-integers.py) | 2026-12-16 20:32:31 |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Python | [View](Python/0045-jump-game-ii.py) | 2026-12-14 |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Python | [View](Python/0048-rotate-image.py) | 2026-12-17 19:33:10 |
-| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Easy | Python | [View](Python/0049-group-anagrams.py) | 2026-12-18 |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Easy | Python | [View](Python/0049-group-anagrams.py) | 2026-12-18 20:36:44 |
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Python | [View](Python/text-justification.py) | 2026-12-03 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | C++ | [View](Two-Pointers/0125-valid-palindrome.cpp) | 2026-11-04 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | C++ | [View](Hashing/0217-contains-duplicate.cpp) | 2026-11-02 |
@@ -84,7 +84,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Easy | Python | [View](Python/3364-minimum-positive-sum-subarray.py) | 2026-11-24 |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | C++ | [View](Arrays/3411-maximum-subarray-with-equal-products.cpp) | 2026-11-24 |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | Hard | Python | [View](Python/3420-count-non-decreasing-subarrays-after-k-operations.py) | 2026-11-24 |
-| 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | Python | [View](Python/3500-minimum-cost-to-divide-array-into-subarrays.py) | 2026-12-18 |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | Python | [View](Python/3500-minimum-cost-to-divide-array-into-subarrays.py) | 2026-12-18 20:35:36 |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | Python | [View](Python/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py) | 2026-12-02 |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | Python | [View](Python/3561-resulting-string-after-adjacent-removals.py) | 2026-12-05 |
 | 3665 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Medium | Python | [View](Python/3665-twisted-mirror-path-count.py) | 2026-12-04 |
