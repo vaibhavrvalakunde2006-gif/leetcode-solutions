@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **85** |
+| Total solutions | **87** |
 | C++ solutions | **35** |
-| Python solutions | **50** |
+| Python solutions | **52** |
 
 ## Complete Solutions Index
 
@@ -46,6 +46,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Python | [View](Python/0045-jump-game-ii.py) | 2026-12-14 |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Python | [View](Python/0048-rotate-image.py) | 2026-12-17 19:33:10 |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Easy | Python | [View](Python/0049-group-anagrams.py) | 2026-12-18 20:36:44 |
+| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Python | [View](Python/0050-powx-n.py) | 2026-12-19 |
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Python | [View](Python/text-justification.py) | 2026-12-03 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | C++ | [View](Two-Pointers/0125-valid-palindrome.cpp) | 2026-11-04 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | C++ | [View](Hashing/0217-contains-duplicate.cpp) | 2026-11-02 |
@@ -63,6 +64,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 1606 | [Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | Hard | Python | [View](Python/1606-find-servers-that-handled-most-number-of-requests.py) | 2026-11-27 |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | Python | [View](Python/1844-replace-all-digits-with-characters.py) | 2026-12-13 |
 | 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | Python | [View](Python/1882-process-tasks-using-servers.py) | 2026-11-29 |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | Python | [View](Python/1961-check-if-string-is-a-prefix-of-array.py) | 2026-12-19 |
 | 1990 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Python | [View](Python/1990-find-all-groups-of-farmland.py) | 2026-12-15 |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Python | [View](Python/2076-process-restricted-friend-requests.py) | 2026-11-29 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | Python | [View](Python/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) | 2026-12-07 |
