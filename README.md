@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **87** |
+| Total solutions | **89** |
 | C++ solutions | **35** |
-| Python solutions | **52** |
+| Python solutions | **54** |
 
 ## Complete Solutions Index
 
@@ -47,6 +47,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Python | [View](Python/0048-rotate-image.py) | 2026-12-17 19:33:10 |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Easy | Python | [View](Python/0049-group-anagrams.py) | 2026-12-18 20:36:44 |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Python | [View](Python/0050-powx-n.py) | 2026-12-19 20:32:47 IST |
+| 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | Python | [View](Python/0051-n-queens.py) | 2026-12-20 23:43:40 IST |
 | 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Python | [View](Python/text-justification.py) | 2026-12-03 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | C++ | [View](Two-Pointers/0125-valid-palindrome.cpp) | 2026-11-04 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | C++ | [View](Hashing/0217-contains-duplicate.cpp) | 2026-11-02 |
@@ -70,6 +71,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | Python | [View](Python/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) | 2026-12-07 |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Medium | Python | [View](Python/2088-count-fertile-pyramids-in-a-land.py) | 2026-12-14 |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | Python | [View](Python/2097-valid-arrangement-of-pairs.py) | 2026-12-06 |
+| 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | Python | [View](Python/2104-sum-of-subarray-ranges.py) | 2026-12-20 23:43:07 IST |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | C++ | [View](Strings/2124-check-if-all-as-appears-before-all-bs.cpp) | 2026-11-22 |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Easy | C++ | [View](Strings/2243-calculate-digit-sum-of-a-string.cpp) | 2026-11-19 |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Python | [View](Python/2256-minimum-average-difference.py) | 2026-12-08 |
