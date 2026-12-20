@@ -86,3 +86,5 @@
 "Minimum Cost to Divide Array Into Subarrays","minimum-cost-to-divide-array-into-subarrays","1797606336","3500","Hard","Python/3500-minimum-cost-to-divide-array-into-subarrays.py","2026-12-18"
 "Pow(x, n)","powx-n","1797692567","50","Medium","Python/0050-powx-n.py","2026-12-19"
 "Check If String Is a Prefix of Array","check-if-string-is-a-prefix-of-array","1797692370","1961","Easy","Python/1961-check-if-string-is-a-prefix-of-array.py","2026-12-19"
+"N-Queens","n-queens","1797790420","51","Hard","Python/0051-n-queens.py","2026-12-20"
+"Sum of Subarray Ranges","sum-of-subarray-ranges","1797790387","2104","Medium","Python/2104-sum-of-subarray-ranges.py","2026-12-20"
