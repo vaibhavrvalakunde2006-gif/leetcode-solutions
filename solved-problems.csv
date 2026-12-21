@@ -88,3 +88,5 @@
 "Check If String Is a Prefix of Array","check-if-string-is-a-prefix-of-array","1797692370","1961","Easy","Python/1961-check-if-string-is-a-prefix-of-array.py","2026-12-19"
 "N-Queens","n-queens","1797790420","51","Hard","Python/0051-n-queens.py","2026-12-20"
 "Sum of Subarray Ranges","sum-of-subarray-ranges","1797790387","2104","Medium","Python/2104-sum-of-subarray-ranges.py","2026-12-20"
+"Substring with Concatenation of All Words","substring-with-concatenation-of-all-words","1797867418","30","Hard","Python/0030-substring-with-concatenation-of-all-words.py","2026-12-21"
+"Check if an Original String Exists Given Two Encoded Strings","check-if-an-original-string-exists-given-two-encoded-strings","1797867363","2060","Hard","Python/2060-check-if-an-original-string-exists-given-two-encoded-strings.py","2026-12-21"
