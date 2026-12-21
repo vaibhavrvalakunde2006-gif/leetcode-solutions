@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **89** |
+| Total solutions | **91** |
 | C++ solutions | **35** |
-| Python solutions | **54** |
+| Python solutions | **56** |
 
 ## Complete Solutions Index
 
@@ -43,6 +43,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Python | [View](Arrays/0027-remove-element.py) | 2026-12-12 |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Python | [View](Python/0028-find-the-index-of-the-first-occurrence-in-a-string.py) | 2026-12-15 |
 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | Python | [View](Python/0029-divide-two-integers.py) | 2026-12-16 20:32:31 |
+| 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | Python | [View](Python/0030-substring-with-concatenation-of-all-words.py) | 2026-12-21 21:06:58 IST |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Python | [View](Python/0045-jump-game-ii.py) | 2026-12-14 |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Python | [View](Python/0048-rotate-image.py) | 2026-12-17 19:33:10 |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Easy | Python | [View](Python/0049-group-anagrams.py) | 2026-12-18 20:36:44 |
@@ -67,6 +68,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | Python | [View](Python/1882-process-tasks-using-servers.py) | 2026-11-29 |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | Python | [View](Python/1961-check-if-string-is-a-prefix-of-array.py) | 2026-12-19 20:29:30 IST |
 | 1990 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Python | [View](Python/1990-find-all-groups-of-farmland.py) | 2026-12-15 |
+| 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | Python | [View](Python/2060-check-if-an-original-string-exists-given-two-encoded-strings.py) | 2026-12-21 21:06:03 IST |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Python | [View](Python/2076-process-restricted-friend-requests.py) | 2026-11-29 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | Python | [View](Python/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) | 2026-12-07 |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Medium | Python | [View](Python/2088-count-fertile-pyramids-in-a-land.py) | 2026-12-14 |
