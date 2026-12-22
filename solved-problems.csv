@@ -90,3 +90,5 @@
 "Sum of Subarray Ranges","sum-of-subarray-ranges","1797790387","2104","Medium","Python/2104-sum-of-subarray-ranges.py","2026-12-20"
 "Substring with Concatenation of All Words","substring-with-concatenation-of-all-words","1797867418","30","Hard","Python/0030-substring-with-concatenation-of-all-words.py","2026-12-21"
 "Check if an Original String Exists Given Two Encoded Strings","check-if-an-original-string-exists-given-two-encoded-strings","1797867363","2060","Hard","Python/2060-check-if-an-original-string-exists-given-two-encoded-strings.py","2026-12-21"
+"Maximum Subarray","maximum-subarray","","53","Medium","Python/0053-maximum-subarray.py","2026-12-22"
+"Minimum Deletions for At Most K Distinct Characters","minimum-deletions-for-at-most-k-distinct-characters","","3545","Easy","Python/3545-minimum-deletions-for-at-most-k-distinct-characters.py","2026-12-22"
