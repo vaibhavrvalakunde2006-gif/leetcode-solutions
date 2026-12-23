@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **93** |
+| Total solutions | **95** |
 | C++ solutions | **35** |
-| Python solutions | **58** |
+| Python solutions | **60** |
 
 ## Complete Solutions Index
 
@@ -43,6 +43,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Python | [View](Arrays/0027-remove-element.py) | 2026-12-12 |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Python | [View](Python/0028-find-the-index-of-the-first-occurrence-in-a-string.py) | 2026-12-15 |
 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | Python | [View](Python/0029-divide-two-integers.py) | 2026-12-16 20:32:31 |
+| 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | Python | [View](Python/0031-next-permutation.py) | 2026-12-23 |
 | 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | Python | [View](Python/0030-substring-with-concatenation-of-all-words.py) | 2026-12-21 21:06:58 IST |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Python | [View](Python/0045-jump-game-ii.py) | 2026-12-14 |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Python | [View](Python/0048-rotate-image.py) | 2026-12-17 19:33:10 |
@@ -78,6 +79,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | C++ | [View](Strings/2124-check-if-all-as-appears-before-all-bs.cpp) | 2026-11-22 |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Easy | C++ | [View](Strings/2243-calculate-digit-sum-of-a-string.cpp) | 2026-11-19 |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Python | [View](Python/2256-minimum-average-difference.py) | 2026-12-08 |
+| 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Medium | Python | [View](Python/2262-total-appeal-of-a-string.py) | 2026-12-23 |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Python | [View](Arrays/2295-replace-elements-in-an-array.py) | 2026-12-10 |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Medium | Python | [View](Python/2301-match-substring-after-replacement.py) | 2026-12-09 |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Medium | C++ | [View](Sorting/2567-minimum-score-by-changing-two-elements.cpp) | 2026-11-19 |
