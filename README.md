@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **95** |
+| Total solutions | **97** |
 | C++ solutions | **35** |
-| Python solutions | **60** |
+| Python solutions | **62** |
 
 ## Complete Solutions Index
 
@@ -44,6 +44,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Python | [View](Python/0028-find-the-index-of-the-first-occurrence-in-a-string.py) | 2026-12-15 |
 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | Python | [View](Python/0029-divide-two-integers.py) | 2026-12-16 20:32:31 |
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | Python | [View](Python/0031-next-permutation.py) | 2026-12-23 |
+| 32 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Hard | Python | [View](Python/0032-longest-valid-parentheses.py) | 2026-12-24 |
 | 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | Python | [View](Python/0030-substring-with-concatenation-of-all-words.py) | 2026-12-21 21:06:58 IST |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Python | [View](Python/0045-jump-game-ii.py) | 2026-12-14 |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Python | [View](Python/0048-rotate-image.py) | 2026-12-17 19:33:10 |
@@ -55,6 +56,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | C++ | [View](Two-Pointers/0125-valid-palindrome.cpp) | 2026-11-04 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | C++ | [View](Hashing/0217-contains-duplicate.cpp) | 2026-11-02 |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | C++ | [View](Hashing/0242-valid-anagram.cpp) | 2026-11-03 |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | Python | [View](Python/0319-bulb-switcher.py) | 2026-12-24 |
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | Easy | C++ | [View](Arrays/0453-minimum-moves-to-equal-array-elements.cpp) | 2026-11-18 |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Medium | C++ | [View](Arrays/0462-minimum-moves-ii.cpp) | 2026-11-02 |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Python | [View](Python/1201-ugly-number-iii.py) | 2026-12-01 |
