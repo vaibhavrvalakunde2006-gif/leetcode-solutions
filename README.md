@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **97** |
+| Total solutions | **98** |
 | C++ solutions | **35** |
-| Python solutions | **62** |
+| Python solutions | **63** |
 
 ## Complete Solutions Index
 
@@ -59,6 +59,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | Python | [View](Python/0319-bulb-switcher.py) | 2026-12-24 |
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | Easy | C++ | [View](Arrays/0453-minimum-moves-to-equal-array-elements.cpp) | 2026-11-18 |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Medium | C++ | [View](Arrays/0462-minimum-moves-ii.cpp) | 2026-11-02 |
+| 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | Python | [View](Python/0672-bulb-switcher-ii.py) | 2026-12-25 |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Python | [View](Python/1201-ugly-number-iii.py) | 2026-12-01 |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | Python | [View](Python/1202-smallest-string-with-swaps.py) | 2026-12-02 |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | Python | [View](Python/sort-items-by-groups-respecting-dependencies.py) | 2026-12-03 |
