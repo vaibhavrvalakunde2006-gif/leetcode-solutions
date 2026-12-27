@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **98** |
+| Total solutions | **99** |
 | C++ solutions | **35** |
-| Python solutions | **63** |
+| Python solutions | **64** |
 
 ## Complete Solutions Index
 
@@ -109,6 +109,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | Python | [View](Python/3842-toggle-light-bulbs.py) | 2026-12-26 |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | Python | [View](Python/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) | 2026-12-17 19:32:26 |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Python | [View](Python/3884-first-matching-character-from-both-ends.py) | 2026-12-04 |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | Python | [View](Python/3894-traffic-signal-color.py) | 2026-12-27 |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | C++ | [View](Arrays/3934-smallest-unique-subarray.cpp) | 2026-11-25 |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Python | [View](Python/3946-maximum-number-of-items-from-sale-i.py) | 2026-11-27 |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Python | [View](Python/3947-maximum-number-of-items-from-sale-ii.py) | 2026-11-28 |
