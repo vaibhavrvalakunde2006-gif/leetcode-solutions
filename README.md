@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **100** |
+| Total solutions | **101** |
 | C++ solutions | **35** |
-| Python solutions | **65** |
+| Python solutions | **66** |
 
 ## Complete Solutions Index
 
@@ -98,6 +98,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | Hard | Python | [View](Python/3420-count-non-decreasing-subarrays-after-k-operations.py) | 2026-11-24 |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | Python | [View](Python/3545-minimum-deletions-for-at-most-k-distinct-characters.py) | 2026-12-22 |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | Python | [View](Python/3500-minimum-cost-to-divide-array-into-subarrays.py) | 2026-12-18 20:35:36 |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | Python | [View](Dynamic-Programming/3530-maximum-profit-from-valid-topological-order-in-dag.py) | 2026-12-29 |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | Python | [View](Python/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py) | 2026-12-02 |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | Python | [View](Python/3561-resulting-string-after-adjacent-removals.py) | 2026-12-05 |
 | 3665 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Medium | Python | [View](Python/3665-twisted-mirror-path-count.py) | 2026-12-04 |
