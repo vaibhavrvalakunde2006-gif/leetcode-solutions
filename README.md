@@ -6,9 +6,9 @@ My collection of accepted LeetCode solutions in C++ and Python.
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **101** |
+| Total solutions | **102** |
 | C++ solutions | **35** |
-| Python solutions | **66** |
+| Python solutions | **67** |
 
 ## Complete Solutions Index
 
@@ -73,6 +73,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | Python | [View](Python/1882-process-tasks-using-servers.py) | 2026-11-29 |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | Python | [View](Python/1961-check-if-string-is-a-prefix-of-array.py) | 2026-12-19 20:29:30 IST |
 | 1990 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Python | [View](Python/1990-find-all-groups-of-farmland.py) | 2026-12-15 |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Python | [View](Python/2053-kth-distinct-string-in-an-array.py) | 2026-12-30 |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | Python | [View](Python/2060-check-if-an-original-string-exists-given-two-encoded-strings.py) | 2026-12-21 21:06:03 IST |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Python | [View](Python/2076-process-restricted-friend-requests.py) | 2026-11-29 |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | Python | [View](Python/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) | 2026-12-07 |
