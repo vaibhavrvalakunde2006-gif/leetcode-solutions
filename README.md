@@ -117,7 +117,6 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Python | [View](Python/3947-maximum-number-of-items-from-sale-ii.py) | 2026-11-28 |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | Python | [View](Python/3983-subsequence-after-one-replacement.py) | 2026-12-11 |
 | 3964 | [Minimum Lights to Illuminate a Road](https://www.google.com/search?q=Minimum+Lights+to+Illuminate+a+Road) | Unknown | Python | [View](Python/minimum-lights-to-illuminate-a-road.py) | 2026-12-28 23:38:14 IST |
-
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Python | [View](Python/1791-find-center-of-star-graph.py) | 2026-12-31 |
 
 ## Submission History
