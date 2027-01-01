@@ -1,13 +1,14 @@
 ﻿# LeetCode Solutions
 
-My collection of accepted LeetCode solutions in C++ and Python.
+My collection of accepted LeetCode solutions in C++, Python, and Java.
 
 ## Repository Statistics
 
 | Metric | Count |
 |---|---:|
-| Total solutions | **103** |
+| Total solutions | **104** |
 | C++ solutions | **35** |
+| Java solutions | **1** |
 | Python solutions | **68** |
 
 ## Complete Solutions Index
@@ -56,6 +57,7 @@ My collection of accepted LeetCode solutions in C++ and Python.
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | C++ | [View](Two-Pointers/0125-valid-palindrome.cpp) | 2026-11-04 |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | C++ | [View](Hashing/0217-contains-duplicate.cpp) | 2026-11-02 |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | C++ | [View](Hashing/0242-valid-anagram.cpp) | 2026-11-03 |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Java | [View](Java/0278-first-bad-version.java) | 2027-01-01 |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | Python | [View](Python/0319-bulb-switcher.py) | 2026-12-24 |
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | Easy | C++ | [View](Arrays/0453-minimum-moves-to-equal-array-elements.cpp) | 2026-11-18 |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Medium | C++ | [View](Arrays/0462-minimum-moves-ii.cpp) | 2026-11-02 |
